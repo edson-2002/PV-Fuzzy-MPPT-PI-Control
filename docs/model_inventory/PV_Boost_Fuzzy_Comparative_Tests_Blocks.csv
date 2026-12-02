@@ -1,0 +1,91 @@
+Nombre,Ruta,Tipo,Mascara
+Abs,PV_Boost_Fuzzy_Comparative_Tests/Abs,Abs,
+Bias,PV_Boost_Fuzzy_Comparative_Tests/Bias,Bias,
+Bus
+Selector,PV_Boost_Fuzzy_Comparative_Tests/Bus
+Selector,BusSelector,
+C0,PV_Boost_Fuzzy_Comparative_Tests/C0,PMComponent,Series RLC Branch
+C1,PV_Boost_Fuzzy_Comparative_Tests/C1,PMComponent,Series RLC Branch
+Compare
+To Constant,PV_Boost_Fuzzy_Comparative_Tests/Compare
+To Constant,SubSystem,Compare To Constant
+Constant,PV_Boost_Fuzzy_Comparative_Tests/Constant,Constant,
+Constant1,PV_Boost_Fuzzy_Comparative_Tests/Constant1,Constant,
+Constant2,PV_Boost_Fuzzy_Comparative_Tests/Constant2,Constant,
+Constant3,PV_Boost_Fuzzy_Comparative_Tests/Constant3,Constant,
+Constant4,PV_Boost_Fuzzy_Comparative_Tests/Constant4,Constant,
+Constant6,PV_Boost_Fuzzy_Comparative_Tests/Constant6,Constant,
+Current Measurement,PV_Boost_Fuzzy_Comparative_Tests/Current Measurement,SubSystem,Current Measurement
+Difference,PV_Boost_Fuzzy_Comparative_Tests/Difference,SubSystem,Difference
+Difference1,PV_Boost_Fuzzy_Comparative_Tests/Difference1,SubSystem,Difference
+Difference2,PV_Boost_Fuzzy_Comparative_Tests/Difference2,SubSystem,Difference
+Difference3,PV_Boost_Fuzzy_Comparative_Tests/Difference3,SubSystem,Difference
+Diode,PV_Boost_Fuzzy_Comparative_Tests/Diode,SubSystem,Diode
+Discrete
+Transfer Fcn,PV_Boost_Fuzzy_Comparative_Tests/Discrete
+Transfer Fcn,DiscreteTransferFcn,
+Discrete
+Transfer Fcn1,PV_Boost_Fuzzy_Comparative_Tests/Discrete
+Transfer Fcn1,DiscreteTransferFcn,
+Divide,PV_Boost_Fuzzy_Comparative_Tests/Divide,Product,
+Fuzzy Logic 
+Controller,PV_Boost_Fuzzy_Comparative_Tests/Fuzzy Logic 
+Controller,SubSystem,Fuzzy Inference System
+Gain,PV_Boost_Fuzzy_Comparative_Tests/Gain,Gain,
+Gain1,PV_Boost_Fuzzy_Comparative_Tests/Gain1,Gain,
+L,PV_Boost_Fuzzy_Comparative_Tests/L,PMComponent,Series RLC Branch
+Load,PV_Boost_Fuzzy_Comparative_Tests/Load,PMComponent,Series RLC Branch
+MATLAB Function,PV_Boost_Fuzzy_Comparative_Tests/MATLAB Function,SubSystem,
+MATLAB Function1,PV_Boost_Fuzzy_Comparative_Tests/MATLAB Function1,SubSystem,
+Mosfet,PV_Boost_Fuzzy_Comparative_Tests/Mosfet,SubSystem,Mosfet
+Mux,PV_Boost_Fuzzy_Comparative_Tests/Mux,Mux,
+PV Array,PV_Boost_Fuzzy_Comparative_Tests/PV Array,SubSystem,PV array
+PWM Generator,PV_Boost_Fuzzy_Comparative_Tests/PWM Generator,SubSystem,PWM Generator
+Product,PV_Boost_Fuzzy_Comparative_Tests/Product,Product,
+Product1,PV_Boost_Fuzzy_Comparative_Tests/Product1,Product,
+Product2,PV_Boost_Fuzzy_Comparative_Tests/Product2,Product,
+Product3,PV_Boost_Fuzzy_Comparative_Tests/Product3,Product,
+Repeating
+Sequence
+Stair,PV_Boost_Fuzzy_Comparative_Tests/Repeating
+Sequence
+Stair,SubSystem,Repeating Sequence Stair
+Repeating
+Sequence
+Stair1,PV_Boost_Fuzzy_Comparative_Tests/Repeating
+Sequence
+Stair1,SubSystem,Repeating Sequence Stair
+Resettable Delay,PV_Boost_Fuzzy_Comparative_Tests/Resettable Delay,Delay,
+Saturation,PV_Boost_Fuzzy_Comparative_Tests/Saturation,Saturate,
+Saturation1,PV_Boost_Fuzzy_Comparative_Tests/Saturation1,Saturate,
+Saturation2,PV_Boost_Fuzzy_Comparative_Tests/Saturation2,Saturate,
+Scope,PV_Boost_Fuzzy_Comparative_Tests/Scope,Scope,
+Scope1,PV_Boost_Fuzzy_Comparative_Tests/Scope1,Scope,
+Scope10,PV_Boost_Fuzzy_Comparative_Tests/Scope10,Scope,
+Scope11,PV_Boost_Fuzzy_Comparative_Tests/Scope11,Scope,
+Scope12,PV_Boost_Fuzzy_Comparative_Tests/Scope12,Scope,
+Scope2,PV_Boost_Fuzzy_Comparative_Tests/Scope2,Scope,
+Scope3,PV_Boost_Fuzzy_Comparative_Tests/Scope3,Scope,
+Scope4,PV_Boost_Fuzzy_Comparative_Tests/Scope4,Scope,
+Scope5,PV_Boost_Fuzzy_Comparative_Tests/Scope5,Scope,
+Scope6,PV_Boost_Fuzzy_Comparative_Tests/Scope6,Scope,
+Scope8,PV_Boost_Fuzzy_Comparative_Tests/Scope8,Scope,
+Scope9,PV_Boost_Fuzzy_Comparative_Tests/Scope9,Scope,
+Sum,PV_Boost_Fuzzy_Comparative_Tests/Sum,Sum,
+To Workspace,PV_Boost_Fuzzy_Comparative_Tests/To Workspace,ToWorkspace,
+To Workspace1,PV_Boost_Fuzzy_Comparative_Tests/To Workspace1,ToWorkspace,
+To Workspace2,PV_Boost_Fuzzy_Comparative_Tests/To Workspace2,ToWorkspace,
+To Workspace3,PV_Boost_Fuzzy_Comparative_Tests/To Workspace3,ToWorkspace,
+To Workspace4,PV_Boost_Fuzzy_Comparative_Tests/To Workspace4,ToWorkspace,
+Voltage Measurement,PV_Boost_Fuzzy_Comparative_Tests/Voltage Measurement,SubSystem,Voltage Measurement
+Voltage Measurement1,PV_Boost_Fuzzy_Comparative_Tests/Voltage Measurement1,SubSystem,Voltage Measurement
+Zero-Order
+Hold1,PV_Boost_Fuzzy_Comparative_Tests/Zero-Order
+Hold1,ZeroOrderHold,
+Zero-Order
+Hold2,PV_Boost_Fuzzy_Comparative_Tests/Zero-Order
+Hold2,ZeroOrderHold,
+Zero-Order
+Hold5,PV_Boost_Fuzzy_Comparative_Tests/Zero-Order
+Hold5,ZeroOrderHold,
+powergui,PV_Boost_Fuzzy_Comparative_Tests/powergui,SubSystem,PSB option menu block

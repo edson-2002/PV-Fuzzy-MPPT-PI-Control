@@ -1,0 +1,73 @@
+Nombre,Ruta,Tipo,Mascara
+Abs,PV_Boost_Fuzzy_Original/Abs,Abs,
+Bus
+Selector,PV_Boost_Fuzzy_Original/Bus
+Selector,BusSelector,
+C0,PV_Boost_Fuzzy_Original/C0,PMComponent,Series RLC Branch
+C1,PV_Boost_Fuzzy_Original/C1,PMComponent,Series RLC Branch
+Compare
+To Constant,PV_Boost_Fuzzy_Original/Compare
+To Constant,SubSystem,Compare To Constant
+Constant,PV_Boost_Fuzzy_Original/Constant,Constant,
+Constant2,PV_Boost_Fuzzy_Original/Constant2,Constant,
+Constant6,PV_Boost_Fuzzy_Original/Constant6,Constant,
+Current Measurement,PV_Boost_Fuzzy_Original/Current Measurement,SubSystem,Current Measurement
+Difference,PV_Boost_Fuzzy_Original/Difference,SubSystem,Difference
+Difference1,PV_Boost_Fuzzy_Original/Difference1,SubSystem,Difference
+Difference2,PV_Boost_Fuzzy_Original/Difference2,SubSystem,Difference
+Difference3,PV_Boost_Fuzzy_Original/Difference3,SubSystem,Difference
+Diode,PV_Boost_Fuzzy_Original/Diode,SubSystem,Diode
+Divide,PV_Boost_Fuzzy_Original/Divide,Product,
+Fuzzy Logic 
+Controller,PV_Boost_Fuzzy_Original/Fuzzy Logic 
+Controller,SubSystem,Fuzzy Inference System
+Gain,PV_Boost_Fuzzy_Original/Gain,Gain,
+L,PV_Boost_Fuzzy_Original/L,PMComponent,Series RLC Branch
+Load,PV_Boost_Fuzzy_Original/Load,PMComponent,Series RLC Branch
+Mosfet,PV_Boost_Fuzzy_Original/Mosfet,SubSystem,Mosfet
+Mux,PV_Boost_Fuzzy_Original/Mux,Mux,
+PV Array,PV_Boost_Fuzzy_Original/PV Array,SubSystem,PV array
+PWM Generator,PV_Boost_Fuzzy_Original/PWM Generator,SubSystem,PWM Generator
+Product,PV_Boost_Fuzzy_Original/Product,Product,
+Product1,PV_Boost_Fuzzy_Original/Product1,Product,
+Product2,PV_Boost_Fuzzy_Original/Product2,Product,
+Product3,PV_Boost_Fuzzy_Original/Product3,Product,
+Repeating
+Sequence
+Stair,PV_Boost_Fuzzy_Original/Repeating
+Sequence
+Stair,SubSystem,Repeating Sequence Stair
+Repeating
+Sequence
+Stair1,PV_Boost_Fuzzy_Original/Repeating
+Sequence
+Stair1,SubSystem,Repeating Sequence Stair
+Resettable Delay,PV_Boost_Fuzzy_Original/Resettable Delay,Delay,
+Saturation,PV_Boost_Fuzzy_Original/Saturation,Saturate,
+Saturation1,PV_Boost_Fuzzy_Original/Saturation1,Saturate,
+Saturation2,PV_Boost_Fuzzy_Original/Saturation2,Saturate,
+Scope,PV_Boost_Fuzzy_Original/Scope,Scope,
+Scope1,PV_Boost_Fuzzy_Original/Scope1,Scope,
+Scope10,PV_Boost_Fuzzy_Original/Scope10,Scope,
+Scope11,PV_Boost_Fuzzy_Original/Scope11,Scope,
+Scope12,PV_Boost_Fuzzy_Original/Scope12,Scope,
+Scope2,PV_Boost_Fuzzy_Original/Scope2,Scope,
+Scope3,PV_Boost_Fuzzy_Original/Scope3,Scope,
+Scope4,PV_Boost_Fuzzy_Original/Scope4,Scope,
+Scope5,PV_Boost_Fuzzy_Original/Scope5,Scope,
+Scope6,PV_Boost_Fuzzy_Original/Scope6,Scope,
+Scope8,PV_Boost_Fuzzy_Original/Scope8,Scope,
+Scope9,PV_Boost_Fuzzy_Original/Scope9,Scope,
+Sum,PV_Boost_Fuzzy_Original/Sum,Sum,
+Voltage Measurement,PV_Boost_Fuzzy_Original/Voltage Measurement,SubSystem,Voltage Measurement
+Voltage Measurement1,PV_Boost_Fuzzy_Original/Voltage Measurement1,SubSystem,Voltage Measurement
+Zero-Order
+Hold1,PV_Boost_Fuzzy_Original/Zero-Order
+Hold1,ZeroOrderHold,
+Zero-Order
+Hold2,PV_Boost_Fuzzy_Original/Zero-Order
+Hold2,ZeroOrderHold,
+Zero-Order
+Hold5,PV_Boost_Fuzzy_Original/Zero-Order
+Hold5,ZeroOrderHold,
+powergui,PV_Boost_Fuzzy_Original/powergui,SubSystem,PSB option menu block

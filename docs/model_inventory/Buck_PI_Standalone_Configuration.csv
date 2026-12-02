@@ -1,0 +1,9 @@
+Parameter,Value
+StartTime,0.0
+StopTime,10.0
+SolverType,Variable-step
+Solver,ode45
+FixedStep,auto
+MaxStep,auto
+RelTol,1e-3
+AbsTol,auto

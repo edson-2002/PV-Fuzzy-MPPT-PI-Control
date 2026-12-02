@@ -1,0 +1,11 @@
+function E = fcn(dP,dV)
+
+tol = 0.1;
+
+if abs(dV) <= tol
+    E = 0;
+else
+    E = dP/dV;
+end
+
+end

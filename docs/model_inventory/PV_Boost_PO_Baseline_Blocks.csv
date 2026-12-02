@@ -1,0 +1,88 @@
+Nombre,Ruta,Tipo,Mascara
+Abs,PV_Boost_PO_Baseline/Abs,Abs,
+Bias,PV_Boost_PO_Baseline/Bias,Bias,
+Bus
+Selector,PV_Boost_PO_Baseline/Bus
+Selector,BusSelector,
+C0,PV_Boost_PO_Baseline/C0,PMComponent,Series RLC Branch
+C1,PV_Boost_PO_Baseline/C1,PMComponent,Series RLC Branch
+Compare
+To Constant,PV_Boost_PO_Baseline/Compare
+To Constant,SubSystem,Compare To Constant
+Constant,PV_Boost_PO_Baseline/Constant,Constant,
+Constant1,PV_Boost_PO_Baseline/Constant1,Constant,
+Constant2,PV_Boost_PO_Baseline/Constant2,Constant,
+Constant3,PV_Boost_PO_Baseline/Constant3,Constant,
+Constant4,PV_Boost_PO_Baseline/Constant4,Constant,
+Constant6,PV_Boost_PO_Baseline/Constant6,Constant,
+Current Measurement,PV_Boost_PO_Baseline/Current Measurement,SubSystem,Current Measurement
+Difference,PV_Boost_PO_Baseline/Difference,SubSystem,Difference
+Difference1,PV_Boost_PO_Baseline/Difference1,SubSystem,Difference
+Difference2,PV_Boost_PO_Baseline/Difference2,SubSystem,Difference
+Difference3,PV_Boost_PO_Baseline/Difference3,SubSystem,Difference
+Diode,PV_Boost_PO_Baseline/Diode,SubSystem,Diode
+Discrete
+Transfer Fcn,PV_Boost_PO_Baseline/Discrete
+Transfer Fcn,DiscreteTransferFcn,
+Discrete
+Transfer Fcn1,PV_Boost_PO_Baseline/Discrete
+Transfer Fcn1,DiscreteTransferFcn,
+Divide,PV_Boost_PO_Baseline/Divide,Product,
+Fuzzy Logic 
+Controller,PV_Boost_PO_Baseline/Fuzzy Logic 
+Controller,SubSystem,Fuzzy Inference System
+Gain,PV_Boost_PO_Baseline/Gain,Gain,
+Gain1,PV_Boost_PO_Baseline/Gain1,Gain,
+L,PV_Boost_PO_Baseline/L,PMComponent,Series RLC Branch
+Load,PV_Boost_PO_Baseline/Load,PMComponent,Series RLC Branch
+MATLAB Function,PV_Boost_PO_Baseline/MATLAB Function,SubSystem,
+Mosfet,PV_Boost_PO_Baseline/Mosfet,SubSystem,Mosfet
+Mux,PV_Boost_PO_Baseline/Mux,Mux,
+PV Array,PV_Boost_PO_Baseline/PV Array,SubSystem,PV array
+PWM Generator,PV_Boost_PO_Baseline/PWM Generator,SubSystem,PWM Generator
+Product,PV_Boost_PO_Baseline/Product,Product,
+Product1,PV_Boost_PO_Baseline/Product1,Product,
+Product2,PV_Boost_PO_Baseline/Product2,Product,
+Product3,PV_Boost_PO_Baseline/Product3,Product,
+Repeating
+Sequence
+Stair,PV_Boost_PO_Baseline/Repeating
+Sequence
+Stair,SubSystem,Repeating Sequence Stair
+Repeating
+Sequence
+Stair1,PV_Boost_PO_Baseline/Repeating
+Sequence
+Stair1,SubSystem,Repeating Sequence Stair
+Resettable Delay,PV_Boost_PO_Baseline/Resettable Delay,Delay,
+Saturation,PV_Boost_PO_Baseline/Saturation,Saturate,
+Saturation1,PV_Boost_PO_Baseline/Saturation1,Saturate,
+Saturation2,PV_Boost_PO_Baseline/Saturation2,Saturate,
+Scope,PV_Boost_PO_Baseline/Scope,Scope,
+Scope1,PV_Boost_PO_Baseline/Scope1,Scope,
+Scope10,PV_Boost_PO_Baseline/Scope10,Scope,
+Scope11,PV_Boost_PO_Baseline/Scope11,Scope,
+Scope12,PV_Boost_PO_Baseline/Scope12,Scope,
+Scope2,PV_Boost_PO_Baseline/Scope2,Scope,
+Scope3,PV_Boost_PO_Baseline/Scope3,Scope,
+Scope4,PV_Boost_PO_Baseline/Scope4,Scope,
+Scope5,PV_Boost_PO_Baseline/Scope5,Scope,
+Scope6,PV_Boost_PO_Baseline/Scope6,Scope,
+Scope8,PV_Boost_PO_Baseline/Scope8,Scope,
+Scope9,PV_Boost_PO_Baseline/Scope9,Scope,
+Sum,PV_Boost_PO_Baseline/Sum,Sum,
+To Workspace,PV_Boost_PO_Baseline/To Workspace,ToWorkspace,
+To Workspace1,PV_Boost_PO_Baseline/To Workspace1,ToWorkspace,
+To Workspace2,PV_Boost_PO_Baseline/To Workspace2,ToWorkspace,
+Voltage Measurement,PV_Boost_PO_Baseline/Voltage Measurement,SubSystem,Voltage Measurement
+Voltage Measurement1,PV_Boost_PO_Baseline/Voltage Measurement1,SubSystem,Voltage Measurement
+Zero-Order
+Hold1,PV_Boost_PO_Baseline/Zero-Order
+Hold1,ZeroOrderHold,
+Zero-Order
+Hold2,PV_Boost_PO_Baseline/Zero-Order
+Hold2,ZeroOrderHold,
+Zero-Order
+Hold5,PV_Boost_PO_Baseline/Zero-Order
+Hold5,ZeroOrderHold,
+powergui,PV_Boost_PO_Baseline/powergui,SubSystem,PSB option menu block

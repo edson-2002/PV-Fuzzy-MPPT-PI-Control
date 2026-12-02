@@ -1,0 +1,47 @@
+Nombre,Ruta,Tipo,Mascara
+Capacitor2,Buck_PI_Standalone/Capacitor2,PMComponent,Series RLC Branch
+DC Voltage Source,Buck_PI_Standalone/DC Voltage Source,SimscapeBlock,DC Voltage Source
+DC Voltage Source1,Buck_PI_Standalone/DC Voltage Source1,SimscapeBlock,DC Voltage Source
+DC Voltage Source2,Buck_PI_Standalone/DC Voltage Source2,SimscapeBlock,DC Voltage Source
+DC Voltage Source3,Buck_PI_Standalone/DC Voltage Source3,SubSystem,DC Voltage Source
+Diode2,Buck_PI_Standalone/Diode2,SubSystem,Diode
+Inductor2,Buck_PI_Standalone/Inductor2,PMComponent,Series RLC Branch
+Mosfet2,Buck_PI_Standalone/Mosfet2,SubSystem,Mosfet
+Product2,Buck_PI_Standalone/Product2,Product,
+Relational
+Operator2,Buck_PI_Standalone/Relational
+Operator2,RelationalOperator,
+Repeating
+Sequence2,Buck_PI_Standalone/Repeating
+Sequence2,SubSystem,Repeating table
+Scope1,Buck_PI_Standalone/Scope1,Scope,
+Scope2,Buck_PI_Standalone/Scope2,Scope,
+Scope4,Buck_PI_Standalone/Scope4,Scope,
+Scope5,Buck_PI_Standalone/Scope5,Scope,
+Subsystem1,Buck_PI_Standalone/Subsystem1,SubSystem,
+V
+,Buck_PI_Standalone/Subsystem1/V
+,Inport,
+Constant,Buck_PI_Standalone/Subsystem1/Constant,Constant,
+Gain,Buck_PI_Standalone/Subsystem1/Gain,Gain,
+Gain1,Buck_PI_Standalone/Subsystem1/Gain1,Gain,
+Integrator,Buck_PI_Standalone/Subsystem1/Integrator,Integrator,
+Saturation,Buck_PI_Standalone/Subsystem1/Saturation,Saturate,
+Sum,Buck_PI_Standalone/Subsystem1/Sum,Sum,
+Sum1,Buck_PI_Standalone/Subsystem1/Sum1,Sum,
+Duty
+,Buck_PI_Standalone/Subsystem1/Duty
+,Outport,
+Subsystem4,Buck_PI_Standalone/Subsystem4,SubSystem,
+Battery,Buck_PI_Standalone/Subsystem4/Battery,SubSystem,Battery
+Bus
+Selector,Buck_PI_Standalone/Subsystem4/Bus
+Selector,BusSelector,
+Gain,Buck_PI_Standalone/Subsystem4/Gain,Gain,
+Series RLC Branch,Buck_PI_Standalone/Subsystem4/Series RLC Branch,PMComponent,Series RLC Branch
+V++,Buck_PI_Standalone/Subsystem4/V++,PMIOPort,
+V-,Buck_PI_Standalone/Subsystem4/V-,PMIOPort,
+Out1,Buck_PI_Standalone/Subsystem4/Out1,Outport,
+To Workspace2,Buck_PI_Standalone/To Workspace2,ToWorkspace,
+To Workspace3,Buck_PI_Standalone/To Workspace3,ToWorkspace,
+Voltage Measurement1,Buck_PI_Standalone/Voltage Measurement1,SubSystem,Voltage Measurement

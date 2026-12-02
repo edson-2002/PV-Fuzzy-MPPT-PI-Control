@@ -1,0 +1,9 @@
+Parameter,Value
+StartTime,0.0
+StopTime,4
+SolverType,Variable-step
+Solver,VariableStepAuto
+FixedStep,auto
+MaxStep,auto
+RelTol,1e-3
+AbsTol,auto
